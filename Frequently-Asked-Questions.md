@@ -28,18 +28,13 @@ If you allow desktop notifications, Appchan X will show notifications
 * When the Quick Reply encounters a posting error
 * When you are running low on cached captchas while dumping
 
-### How do I disable the fixed header?
-Uncheck `Fixed Header`
-
-<img src=http://i.imgur.com/dmh4ALn.png>
-
 ### How do I make the full board list always expand?
 Uncheck `Custom Board Navigation`
 
 <img src=http://i.imgur.com/HWlhvOz.png>
 
 ### How do I get always-on image prefetching?
-Enable `Replace GIF`, `Replace JPG`, and `Replace PNG`. These are meant to replace the thumbnails with high quality versions, but they also serve as always-on image prefetching.
+Enable `Replace GIF`, `Replace JPG`, `Replace PNG`, and `Replace WEBM`. These are meant to replace the thumbnails with high quality versions, but they also serve as always-on image prefetching.
 
 <img src=http://i.imgur.com/0Uc3lQS.png>
 
@@ -48,10 +43,7 @@ Disable `Updater and Stats in Header`
 
 <img src=http://i.imgur.com/BlkjgAq.png>
 
-### Why can't I make the thread watcher stay at the top of the page?
-You should update. As of v1.1.13, the watcher is now hidden until the [Watcher] shortcut is clicked. This means it won't be following you around the page, and you can bring it up only when you want. As of v1.1.16, you can also enable the `Persistent Thread Watcher` option if you want the old behavior.
-
-### I hate the new heart! How do I get the old watcher icon back?
+### I hate the thread watcher heart icon! How do I get a different one?
 ```
 .watch-thread-link { 
     background-image: url('data:image/gif;base64,R0lGODlhEAAQAJEAAAAAAP///9vb2////yH5BAEAAAMALAAAAAAQABAAAAIvnI+pq+D9DBAUoFkPFnbs7lFZKIJOJJ3MyraoB14jFpOcVMpzrnF3OKlZYsMWowAAOw==') !important;
