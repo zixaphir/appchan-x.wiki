@@ -53,3 +53,8 @@ Disable `Updater and Stats in Header`
     background-image: url('//static.4chan.org/image/favicon-ws.ico') !important;
 }
 ```
+
+### Why is there a blank hidden Questionable mascots category?
+Reserved for NSFW mascots that were removed so I didn't have to add the adult content warning on the Chrome Store.
+
+If you want them back, go into mascots section of your settings and use the "Import Mascot" dialog to import this file: [questionable.json](https://raw.githubusercontent.com/zixaphir/appchan-x/master/questionable.json)
